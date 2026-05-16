@@ -1,0 +1,6 @@
+{
+  "name": "FanIQ - AI Cricket Co-Pilot",
+  "description": "An AI-powered real-time IPL dashboard with live scores, win probability analytics, AI commentary, and an expert cricket analyst chatbot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["AI-driven real-time analytics", "Voice-controlled cricket insights"]
+}
